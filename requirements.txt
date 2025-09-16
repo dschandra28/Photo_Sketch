@@ -1,0 +1,6 @@
+numpy==1.26.4 
+opencv-python==4.8.1.78 
+matplotlib==3.8.1 
+imageio==2.31.1 
+imageio-ffmpeg==0.4.9 
+IPython==8.18.0
